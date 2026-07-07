@@ -1,0 +1,10 @@
+flowchart LR
+    View["View\nBibliotecaView\nEntrada e saida no console"]
+    Controller["Controller\nBibliotecaController\nCasos de uso"]
+    Model["Model\nCatalogoBiblioteca, Livro, Emprestimo\nEstado e regras de dominio"]
+
+    View -->|"chama operacoes"| Controller
+    Controller -->|"coordena regras"| Model
+    Model -->|"retorna entidades/listas"| Controller
+    Controller -->|"retorna resultados"| View
+
