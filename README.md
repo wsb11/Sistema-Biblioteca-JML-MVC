@@ -13,6 +13,12 @@ O projeto usa a arquitetura Model-View-Controller e especificacoes JML nos princ
 - `src/br/ufrn/laes/biblioteca/controller`: operacoes de caso de uso.
 - `src/br/ufrn/laes/biblioteca/view`: interface console.
 - `src/br/ufrn/laes/biblioteca/App.java`: ponto de entrada.
+- `relatorios`: PDFs finais do estudo de JML/Hoare e da implementacao.
+
+## Relatorios
+
+- `relatorios/relatorio-estudo-jml-abnt.pdf`: relatorio teorico sobre JML e Logica de Hoare.
+- `relatorios/relatorio-implementacao-abnt.pdf`: relatorio tecnico da implementacao MVC com JML.
 
 ## Como compilar
 
